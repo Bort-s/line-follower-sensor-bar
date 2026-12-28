@@ -1,0 +1,4 @@
+ID,Name,Designator,Quantity,Supplier,Supplier Part,Price,Total,Link
+1,AFA07-S08FCC-00,FPC1,1,LCSC,C262342,0.095,0.095,https://www.lcsc.com/product-detail/C262342.html
+2,PCB,,1,JLCPCB,,4.81,4.81,https://jlcpcb.com/
+3,Total,,,,,,4.905,
