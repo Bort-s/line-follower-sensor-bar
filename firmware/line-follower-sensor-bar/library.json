@@ -1,0 +1,7 @@
+{
+  "name": "line_follower_sensor_bar",
+  "version": "1.0.0",
+  "description": "16-sensor line follower bar library for https://github.com/Bort-s/line-follower-sensor-bar",
+  "frameworks": "arduino",
+  "headers": "line_follower_sensor_bar.h"
+}
