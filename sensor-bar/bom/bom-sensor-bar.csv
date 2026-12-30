@@ -11,4 +11,5 @@ ID,Name,Designator,Quantity,Supplier,Supplier Part,Price,Total,Link
 10,XL-2012UBC,LED1,1,LCSC,C965817,0.008,0.008,https://www.lcsc.com/product-detail/C965817.html
 11,1kΩ,R1,1,LCSC,C21190,0.002,0.002,https://www.lcsc.com/product-detail/C21190.html
 12,PCB,,1,JLCPCB,,4.81,4.81,https://jlcpcb.com/
-13,Total,,,,,,15.949,
+13,Global Direct Standard Line,,1,Shipping,,17.99,17.99,https://jlcpcb.com/
+14,Total,,,,,,33.939,
